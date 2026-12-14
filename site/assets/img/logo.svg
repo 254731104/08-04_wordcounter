@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="WordCounter Tool logo">
+  <rect width="64" height="64" rx="16" fill="#2563eb"/>
+  <rect x="16" y="12" width="32" height="40" rx="5" fill="#fff"/>
+  <path d="M23 23h18M23 31h18M23 39h11" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="45" cy="43" r="10" fill="#f59e0b" stroke="#fff" stroke-width="2.5"/>
+  <path d="M41 43l3 3 6-6" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

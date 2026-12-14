@@ -1,0 +1,3 @@
+# ads.txt placeholder for WordCounter Tool
+# Advertising is currently disabled in site.config.json.
+# Add authorized vendor entries here before enabling ad delivery.

@@ -1,0 +1,11 @@
+# WordCounter Tool
+
+> A free browser-only word counter for words, characters, sentences, paragraphs, keyword density and reading time.
+
+- Home: https://wordcounter-tool.pages.dev/
+- Keyword density: https://wordcounter-tool.pages.dev/keyword-density.html
+- Reading time: https://wordcounter-tool.pages.dev/reading-time.html
+- Character count: https://wordcounter-tool.pages.dev/char-count.html
+- FAQ: https://wordcounter-tool.pages.dev/faq.html
+
+All counting runs locally; drafts stay in browser storage.

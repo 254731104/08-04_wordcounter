@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About WordCounter Tool | Free Private Writing Metrics</title>
+<meta name="description" content="Learn why WordCounter Tool counts words, characters, sentences and reading time locally in your browser, how the rules work and who the tool is for.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://wordcounter-tool.pages.dev/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WordCounter Tool">
+<meta property="og:title" content="About WordCounter Tool | Free Private Writing Metrics">
+<meta property="og:description" content="Learn why WordCounter Tool counts words, characters, sentences and reading time locally in your browser, how the rules work and who the tool is for.">
+<meta property="og:url" content="https://wordcounter-tool.pages.dev/about.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"About WordCounter Tool","url":"https://wordcounter-tool.pages.dev/about.html","description":"The story and counting principles behind the free browser-based WordCounter Tool.","inLanguage":"en-US"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://wordcounter-tool.pages.dev/"},{"@type":"ListItem","position":2,"name":"About","item":"https://wordcounter-tool.pages.dev/about.html"}]}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("wordcounter-theme")}catch(err){}if(t!=="auto"&&t!=="dark"&&t!=="light")t="auto";var r=t==="auto"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):t;document.documentElement.setAttribute("data-theme",r)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="WordCounter Tool home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span>
+      <span>WordCounter Tool</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+<a href="/index.html">Word Counter</a>
+<a href="/keyword-density.html">Keyword Density</a>
+<a href="/reading-time.html">Reading Time</a>
+<a href="/char-count.html">Char Count</a>
+<a href="/faq.html">FAQ</a>
+<a href="/about.html" class="active">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+<a href="/" class="btn btn-primary btn-sm">Open tool</a>
+    </div>
+  </div>
+</header>
+
+<section class="section-sm">
+  <div class="container prose">
+    <span class="eyebrow">About the project</span>
+    <h1>Writing metrics without the surveillance</h1>
+    <p>WordCounter Tool began with a simple frustration: most online counters ask you to paste your work into a page you do not control. Students paste essays, journalists paste interview notes, and product teams paste unreleased copy. The text is theirs, yet it travels to somebody else's server before a word count appears. This tool takes the opposite approach. The entire counting engine runs as local JavaScript in your browser. Your draft never leaves the device, and there is no account, tracking pixel or analytics request attached to the editor.</p>
+    <h2>What we optimized for</h2>
+    <p>First, speed. The editor updates eight metrics on every input event, using a frame callback so fast typing never blocks the cursor. Second, clarity. The rules behind each number are written down rather than hidden. A word is a Latin or numeric token with apostrophes and hyphens preserved, plus one count per Chinese character when the mixed-language setting is enabled. Characters use Unicode code points. Sentences split on terminal punctuation in English and Chinese. Paragraphs need a blank line. Reading and speaking times use adjustable words-per-minute values and round up to whole minutes.</p>
+    <p>Third, usefulness beyond the headline number. Keyword density ranks the top ten meaningful terms after common stop words are removed. Selected-text statistics let you inspect one paragraph in isolation. Local writing suggestions point out repeated spaces, doubled punctuation, a missing space after a period, duplicated words, a lowercase pronoun, overlong sentences and mixed Chinese-English spacing. None of these suggestions rewrites your work. They simply draw attention to patterns you may want to review.</p>
+    <h2>Who builds with it</h2>
+    <p>Writers use the tool to check essay and article length. Editors use it to compare revisions. Teachers use the reading time estimate to size assignments. Video scriptwriters use the speaking time estimate to fit a runtime. Search engine writers use keyword density to notice repetition before publishing. Because the pages are static and the logic is local, everything keeps working offline and on slow connections. Preferences, drafts and theme choice are saved in browser storage under a consistent wordcounter prefix, and you can clear the draft at any time without affecting the other settings.</p>
+    <p>We believe a utility should do one job well and then get out of the way. That is the whole idea behind this site: a clean editor, honest numbers and no interruption. If a calculation matters to your workflow, the help pages explain exactly how it is produced, so you can decide whether it fits your needs.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><span>WordCounter Tool</span></a>
+        <p>A free, private word counter that runs entirely in your browser. Count words, characters, sentences and reading time without uploading a single line.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/">Word Counter</a><a href="/keyword-density.html">Keyword Density</a><a href="/reading-time.html">Reading Time</a><a href="/char-count.html">Character Count</a></div>
+      <div class="footer-col"><h4>Learn</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/404.html">Error Page</a></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 WordCounter Tool. All rights reserved.</span><span>Built for writers who value their privacy.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

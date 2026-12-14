@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keyword Density Checker | Free Top 10 Keyword Analyzer</title>
+<meta name="description" content="Check keyword density online with a free browser tool. See the top ten words, counts and percentages after stop word filtering, with instant highlighting.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://wordcounter-tool.pages.dev/keyword-density.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WordCounter Tool">
+<meta property="og:title" content="Keyword Density Checker | Free Top 10 Keyword Analyzer">
+<meta property="og:description" content="Check keyword density online with a free browser tool. See the top ten words, counts and percentages after stop word filtering, with instant highlighting.">
+<meta property="og:url" content="https://wordcounter-tool.pages.dev/keyword-density.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Find the words that dominate your draft","description":"Check keyword density online with a free browser tool. See the top ten words, counts and percentages after stop word filtering, with instant highlighting.","step":[{"@type":"HowToStep","name":"Paste the text","text":"Put a draft into the editor. The counter updates every metric immediately."},{"@type":"HowToStep","name":"Review the top ten","text":"Stop words are removed and the remaining terms are ranked by frequency."},{"@type":"HowToStep","name":"Highlight and revise","text":"Click a keyword to see each occurrence and adjust the wording in context."}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://wordcounter-tool.pages.dev/"},{"@type":"ListItem","position":2,"name":"Find the words that dominate your draft","item":"https://wordcounter-tool.pages.dev/keyword-density.html"}]}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("wordcounter-theme")}catch(err){}if(t!=="auto"&&t!=="dark"&&t!=="light")t="auto";var r=t==="auto"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):t;document.documentElement.setAttribute("data-theme",r)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+<script src="assets/js/counter.js" defer></script>
+<script src="assets/js/keywords.js" defer></script>
+<script src="assets/js/grammar.js" defer></script>
+<script src="assets/js/selection.js" defer></script>
+<script src="assets/js/export.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+</head>
+<body data-tool="keyword-density.html">
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="WordCounter Tool home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span>
+      <span>WordCounter Tool</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+<a href="/index.html">Word Counter</a>
+<a href="/keyword-density.html" class="active">Keyword Density</a>
+<a href="/reading-time.html">Reading Time</a>
+<a href="/char-count.html">Char Count</a>
+<a href="/faq.html">FAQ</a>
+<a href="/about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+<a href="/" class="btn btn-primary btn-sm">Open tool</a>
+    </div>
+  </div>
+</header>
+
+<section class="wc-shell">
+  <div class="container">
+    <div class="wc-heading">
+      <span class="eyebrow">Free keyword density tool</span>
+      <h1>Find the words that dominate your draft</h1>
+      <p>Paste your text, review the top ten terms and click any keyword to highlight it.</p>
+    </div>
+    <div class="sticky-summary" aria-hidden="true"><span id="sticky-words">0 words</span><span id="sticky-chars">0 chars</span><span id="sticky-reading">0 min read</span></div>
+    <div class="wc-layout">
+      <div>
+        <div class="wc-card wc-editor-card">
+          <div class="wc-toolbar">
+            <button type="button" class="btn btn-primary btn-sm" id="btn-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copy all</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-download">Download .txt</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-sample">Load sample</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-clear">Clear</button>
+            <span class="spacer"></span>
+            <span class="hint-text" id="busy" hidden>Counting&hellip;</span>
+          </div>
+          <div id="editor-wrap">
+            <div id="mirror" aria-hidden="true"></div>
+            <textarea id="editor" aria-label="Text to count" spellcheck="false" data-sample="Good writing starts with clear thinking, and a word counter gives you a fast way to see the shape of a draft before you revise it. When you paste a paragraph into the editor, the tool counts every word, every character, every sentence and every paragraph in a single pass. Those numbers are not a verdict on quality, but they are useful signals. A sentence that runs past forty words may need a pause. A page with three hundred words makes a different promise to a reader than a page with three thousand words. Keyword density adds another view. It shows which terms repeat most often after common stop words have been removed, so you can notice accidental repetition or confirm that your main topic stays visible throughout the piece. Reading time and speaking time turn the same text into minutes, which helps when you plan a lesson, a presentation or a video script. The counters use a conservative reading speed and a slower speaking speed, because real audiences need room to think. Everything happens locally on your device. There is no account to create, no upload to wait for and no server that stores your draft. You can highlight a selected passage to count it separately, copy the result, or download the whole draft as a plain text file. Writers use these tools for essays, blog posts, product descriptions, research notes and translations. Students check assignment limits. Editors compare a revised draft with the original. Content teams review keyword balance before publishing. Because the counter runs offline, it works on a train, in a library and on a slow connection. Treat the numbers as a map rather than a destination: they tell you where the text is dense, where it is short and where a reader may need a break. Then use your own judgment to make the prose clearer, kinder and easier to follow. The best drafts feel effortless, and a little measurement early in the process makes that ease much easier to achieve." placeholder="Paste an article or essay to analyze keyword frequency...">Good writing starts with clear thinking, and a word counter gives you a fast way to see the shape of a draft before you revise it. When you paste a paragraph into the editor, the tool counts every word, every character, every sentence and every paragraph in a single pass. Those numbers are not a verdict on quality, but they are useful signals. A sentence that runs past forty words may need a pause. A page with three hundred words makes a different promise to a reader than a page with three thousand words. Keyword density adds another view. It shows which terms repeat most often after common stop words have been removed, so you can notice accidental repetition or confirm that your main topic stays visible throughout the piece. Reading time and speaking time turn the same text into minutes, which helps when you plan a lesson, a presentation or a video script. The counters use a conservative reading speed and a slower speaking speed, because real audiences need room to think. Everything happens locally on your device. There is no account to create, no upload to wait for and no server that stores your draft. You can highlight a selected passage to count it separately, copy the result, or download the whole draft as a plain text file. Writers use these tools for essays, blog posts, product descriptions, research notes and translations. Students check assignment limits. Editors compare a revised draft with the original. Content teams review keyword balance before publishing. Because the counter runs offline, it works on a train, in a library and on a slow connection. Treat the numbers as a map rather than a destination: they tell you where the text is dense, where it is short and where a reader may need a break. Then use your own judgment to make the prose clearer, kinder and easier to follow. The best drafts feel effortless, and a little measurement early in the process makes that ease much easier to achieve.</textarea>
+            <div id="sel-bar" hidden aria-live="polite">Selected: <span id="sel-words">0</span> words &middot; <span id="sel-chars">0</span> chars &middot; <span id="sel-sentences">0</span> sentences <button type="button" id="sel-copy">Copy selection</button><button type="button" id="sel-clear">Clear highlight</button></div>
+          </div>
+          <div class="wc-editor-foot"><span id="limit-meter">0 / 200,000 characters</span><span id="draft-status">Start typing to begin</span></div>
+        </div>
+        <div class="quick-links">
+          <a href="/keyword-density.html">Keyword density &rarr;</a>
+          <a href="/reading-time.html">Reading time &rarr;</a>
+          <a href="/char-count.html">Character count &rarr;</a>
+        </div>
+      </div>
+      <details class="wc-card wc-stats" open>
+        <summary>Live statistics and preferences <span>8 metrics</span></summary>
+        <div class="stat-grid"><button type="button" class="stat-card" data-stat="words" title="Click to copy this value"><span class="stat-label">Words</span><span class="stat-value">0</span></button>
+<button type="button" class="stat-card" data-stat="chars" title="Click to copy this value"><span class="stat-label">Characters (with spaces)</span><span class="stat-value">0</span></button>
+<button type="button" class="stat-card" data-stat="charsNoSpace" title="Click to copy this value"><span class="stat-label">Characters (no spaces)</span><span class="stat-value">0</span></button>
+<button type="button" class="stat-card" data-stat="sentences" title="Click to copy this value"><span class="stat-label">Sentences</span><span class="stat-value">0</span></button>
+<button type="button" class="stat-card" data-stat="paragraphs" title="Click to copy this value"><span class="stat-label">Paragraphs</span><span class="stat-value">0</span></button>
+<button type="button" class="stat-card" data-stat="effectiveWords" title="Click to copy this value"><span class="stat-label">Effective words</span><span class="stat-value">0</span></button>
+<button type="button" class="stat-card" data-stat="readingMinutes" title="Click to copy this value"><span class="stat-label">Reading time</span><span class="stat-value">0</span></button>
+<button type="button" class="stat-card" data-stat="speakingMinutes" title="Click to copy this value"><span class="stat-label">Speaking time</span><span class="stat-value">0</span></button></div>
+        <div class="panel keyword-panel">
+          <h3 class="panel-title">Keyword density <span class="hint-text">Top 10</span></h3>
+          <div id="keywords-list"></div>
+          <p class="hint-text">Click a keyword to highlight every occurrence in the editor.</p>
+        </div>
+        <div class="panel grammar-panel">
+          <h3 class="panel-title">Writing suggestions <span class="badge badge-success" id="grammar-badge">0</span></h3>
+          <div id="grammar-list"></div>
+        </div>
+        <div class="panel pref-panel">
+          <h3 class="panel-title">Counting preferences</h3>
+          <div class="pref-row"><label for="pref-reading">Reading speed: <span id="pref-reading-out">200 WPM</span></label><input type="range" id="pref-reading" min="100" max="400" step="10" value="200"></div>
+          <div class="pref-row"><label for="pref-speaking">Speaking speed: <span id="pref-speaking-out">130 WPM</span></label><input type="range" id="pref-speaking" min="80" max="220" step="5" value="130"></div>
+          <label class="pref-check"><input type="checkbox" id="pref-cjk" checked> Count Chinese characters as words</label>
+          <label class="pref-check"><input type="checkbox" id="pref-selection" checked> Show selected-text bar</label>
+          <label class="pref-check"><input type="checkbox" id="pref-grammar" checked> Show writing suggestions</label>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-reset-prefs">Restore defaults</button>
+        </div>
+        <div class="adsense-slot"><div class="ad-slot" id="ad-stats">Advertisement space</div></div>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="section-sm">
+  <div class="container prose">
+    <h2>How to read keyword density without overthinking it</h2>
+    <p>Keyword density measures how often a term appears relative to the number of meaningful words in a piece of writing. It is usually expressed as a percentage. If the word "garden" appears six times in a text with one hundred kept words, its density is six percent. The figure is simple to calculate but easy to misuse. Search engines do not reward a magic density threshold, and forcing a term into every sentence makes prose awkward. Use the number as a mirror: it shows the vocabulary you actually chose, not the vocabulary you intended to choose.</p>
+    <p>The keyword density tool above applies a stop word list before calculating anything. Common function words such as the, a, an, and, or, but, of, to, in, on, for, with, is, are, was, were, be, been, it, this and that are removed, along with their Chinese equivalents. Short English tokens of one character are also skipped. The remaining tokens are grouped case-insensitively, counted, sorted by frequency and displayed as the top ten. Ties are resolved alphabetically, so the result is stable every time you run it. The horizontal bar beside each term is proportional to the highest density in the current list, which makes comparison quick.</p>
+    <h3>A practical review routine</h3>
+    <p>Start by writing your draft without looking at the table. Then paste it into the editor and read the top ten terms. If your main subject is absent from the list, you may have drifted away from the brief. If one term dominates, look for places where a synonym or a pronoun would read more naturally. Click a keyword to highlight each occurrence and judge them in context. A repeated phrase in a technical section may be entirely appropriate, while the same phrase in an introduction may feel mechanical. After editing, paste the revised version again and compare the numbers.</p>
+    <p>Density works best alongside the other metrics in the panel. A short paragraph can show a high percentage from just two repetitions, so always look at the raw count as well as the percentage. Reading time tells you whether the piece is long enough for the density figure to be meaningful. Effective words tells you how much text survived stop word filtering. The selected-text bar lets you check one section in isolation, which is useful when a long article has uneven keyword distribution. Everything runs locally, so you can revise sensitive drafts without sending them anywhere. The table is a guide for human editing, not a score to chase.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><span>WordCounter Tool</span></a>
+        <p>A free, private word counter that runs entirely in your browser. Count words, characters, sentences and reading time without uploading a single line.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/">Word Counter</a><a href="/keyword-density.html">Keyword Density</a><a href="/reading-time.html">Reading Time</a><a href="/char-count.html">Character Count</a></div>
+      <div class="footer-col"><h4>Learn</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/404.html">Error Page</a></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 WordCounter Tool. All rights reserved.</span><span>Built for writers who value their privacy.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

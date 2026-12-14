@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frequently Asked Questions About Word Counting | WordCounter Tool</title>
+<meta name="description" content="Answers about word count rules, characters with and without spaces, keyword density, reading time, drafts, privacy and offline use of WordCounter Tool.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e12">
+<link rel="canonical" href="https://wordcounter-tool.pages.dev/faq.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WordCounter Tool">
+<meta property="og:title" content="Frequently Asked Questions About Word Counting | WordCounter Tool">
+<meta property="og:description" content="Answers about word count rules, characters with and without spaces, keyword density, reading time, drafts, privacy and offline use of WordCounter Tool.">
+<meta property="og:url" content="https://wordcounter-tool.pages.dev/faq.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tools.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is my text uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. All counting and analysis runs locally in your browser. The draft stays in browser storage on your device."}},{"@type":"Question","name":"How does the tool define a word?","acceptedAnswer":{"@type":"Answer","text":"Latin and numeric tokens are words, with apostrophes and internal hyphens preserved. Each Chinese character counts as one word when the mixed-language option is enabled."}},{"@type":"Question","name":"Why do character counts differ?","acceptedAnswer":{"@type":"Answer","text":"One figure includes spaces, tabs and line breaks; the other removes whitespace. Both use Unicode code points."}},{"@type":"Question","name":"How is keyword density calculated?","acceptedAnswer":{"@type":"Answer","text":"Stop words are removed, remaining terms are counted, and each count is divided by the total kept words, shown to one decimal place."}},{"@type":"Question","name":"Can I estimate reading and speaking time?","acceptedAnswer":{"@type":"Answer","text":"Yes. Reading starts at 200 words per minute and speaking at 130; both sliders are adjustable."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://wordcounter-tool.pages.dev/"},{"@type":"ListItem","position":2,"name":"FAQ","item":"https://wordcounter-tool.pages.dev/faq.html"}]}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem("wordcounter-theme")}catch(err){}if(t!=="auto"&&t!=="dark"&&t!=="light")t="auto";var r=t==="auto"?(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"):t;document.documentElement.setAttribute("data-theme",r)})()</script>
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/storage.js" defer></script>
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="brand" aria-label="WordCounter Tool home">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span>
+      <span>WordCounter Tool</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+<a href="/index.html">Word Counter</a>
+<a href="/keyword-density.html">Keyword Density</a>
+<a href="/reading-time.html">Reading Time</a>
+<a href="/char-count.html">Char Count</a>
+<a href="/faq.html" class="active">FAQ</a>
+<a href="/about.html">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
+<a href="/" class="btn btn-primary btn-sm">Open tool</a>
+    </div>
+  </div>
+</header>
+
+<section class="section-sm">
+  <div class="container">
+    <div class="prose"><span class="eyebrow">Help center</span><h1>Frequently asked questions</h1>
+    <p>Short answers about how the counters work and what happens to your text. If a question is not covered here, the contact page explains how to reach us.</p></div>
+    <div style="max-width:760px;margin:0 auto">
+      <details class="faq-item" open><summary>Is my text uploaded anywhere?</summary><p>No. All counting, keyword analysis and writing suggestions run locally in your browser. The draft is saved to browser storage on this device so it can be restored after a refresh. Nothing is transmitted to a server, and there is no account or sign-in.</p></details>
+      <details class="faq-item"><summary>How does the tool define a word?</summary><p>English letters and digits form words, with apostrophes and internal hyphens preserved, so don't and well-known each count as one word. When the mixed-language option is enabled, each Chinese character counts as one word. You can turn that option off in the preferences panel if you only want Latin-script words.</p></details>
+      <details class="faq-item"><summary>Why do characters with and without spaces differ?</summary><p>The first figure counts every character including spaces, tabs and line breaks. The second removes all whitespace before counting. Both use Unicode code points, so one emoji counts as one character. Platforms differ in which figure they expect, so the tool shows both.</p></details>
+      <details class="faq-item"><summary>How is keyword density calculated?</summary><p>Common stop words are removed first. The remaining English terms of two or more characters and all kept Chinese characters are grouped case-insensitively. Each term's count is divided by the total kept words and multiplied by one hundred. The top ten are shown to one decimal place, with the highest frequency first.</p></details>
+      <details class="faq-item"><summary>How are reading and speaking times estimated?</summary><p>Reading time uses two hundred words per minute by default and speaking time uses one hundred and thirty. Both sliders can be adjusted. Chinese characters use separate fixed rates. The result is rounded up to a whole minute, with zero shown for an empty editor and at least one minute for any non-empty text.</p></details>
+      <details class="faq-item"><summary>Can I count only a selected passage?</summary><p>Yes. Drag across text in the editor and a floating bar shows the selected word, character and sentence counts. The same passage is highlighted behind the textarea so you can see exactly what is included. The bar also offers a copy button and a clear button.</p></details>
+      <details class="faq-item"><summary>What happens to my draft when I close the tab?</summary><p>The most recent text, timestamp and caret position stay in browser storage under the wordcounter prefix. When you return, the editor restores them. The Clear button removes the draft after confirmation while leaving your theme and preferences intact.</p></details>
+      <details class="faq-item"><summary>Does the tool work offline?</summary><p>Yes. Once the page has loaded, no network request is needed for any feature. You can keep counting on a train, in a library or with a poor connection. Only your browser's local storage is used.</p></details>
+      <details class="faq-item"><summary>Are the writing suggestions automatic corrections?</summary><p>No. They are local pattern checks for repeated spaces, repeated punctuation, a missing space after a period, doubled words, a lowercase pronoun, long sentences and mixed Chinese-English spacing. Each item links back to its location so you can decide whether to edit.</p></details>
+    </div>
+    <div class="prose"><h2>Writing tools worth trying</h2><p>Once your draft is measured, a dedicated outlining tool can help you restructure long sections, and a focused proofreading checklist can catch issues that pattern rules miss. We do not endorse a particular paid service here; use whichever tools fit your workflow and privacy expectations. The counter will still be here when you come back to verify the final numbers.</p></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><span>WordCounter Tool</span></a>
+        <p>A free, private word counter that runs entirely in your browser. Count words, characters, sentences and reading time without uploading a single line.</p>
+      </div>
+      <div class="footer-col"><h4>Tools</h4><a href="/">Word Counter</a><a href="/keyword-density.html">Keyword Density</a><a href="/reading-time.html">Reading Time</a><a href="/char-count.html">Character Count</a></div>
+      <div class="footer-col"><h4>Learn</h4><a href="/about.html">About</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/404.html">Error Page</a></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 WordCounter Tool. All rights reserved.</span><span>Built for writers who value their privacy.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

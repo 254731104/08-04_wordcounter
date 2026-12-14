@@ -1,0 +1,8 @@
+{
+  "brand": "WordCounter Tool",
+  "baseUrl": "https://wordcounter-tool.pages.dev",
+  "themeKey": "wordcounter-theme",
+  "storagePrefix": "wordcounter-",
+  "adsense": { "enabled": false, "slot": "" },
+  "pricingPage": false
+}

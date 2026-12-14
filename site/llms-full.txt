@@ -1,0 +1,14 @@
+# WordCounter Tool — full summary
+
+WordCounter Tool is a static, offline-capable word counter. It counts words using Latin and numeric tokens with preserved apostrophes and hyphens, plus one word per Chinese character when enabled. Characters use Unicode code points and are shown with and without whitespace. Sentences split on English and Chinese terminal punctuation; paragraphs require a blank line. Reading time defaults to 200 words per minute and speaking time to 130, both adjustable. Keyword density filters a fixed stop word list and ranks the top ten terms by frequency. Drafts, preferences and theme choice are stored locally under the wordcounter prefix.
+
+- https://wordcounter-tool.pages.dev/
+- https://wordcounter-tool.pages.dev/keyword-density.html
+- https://wordcounter-tool.pages.dev/reading-time.html
+- https://wordcounter-tool.pages.dev/char-count.html
+- https://wordcounter-tool.pages.dev/about.html
+- https://wordcounter-tool.pages.dev/faq.html
+- https://wordcounter-tool.pages.dev/contact.html
+- https://wordcounter-tool.pages.dev/privacy.html
+- https://wordcounter-tool.pages.dev/terms.html
+- https://wordcounter-tool.pages.dev/404.html
